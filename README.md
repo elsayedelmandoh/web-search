@@ -93,6 +93,7 @@ https://huggingface.co/spaces/elsayedelmandoh/Gemini_3_Web_Search
 4. Push to your fork and open a pull request.
 
 ## Author
-Developed by Elsayed Elmandoh — NLP Engineer.  
-LinkedIn: https://linkedin.com/in/elsayed-elmandoh-b5849a1b8/  
-X/Twitter: https://x.com/aangparker
+
+developed by
+
+* elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
