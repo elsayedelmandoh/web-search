@@ -11,6 +11,8 @@ short_description: An app for grounded response
 ---
 # Gemini Web Search Application
 
+**Live demo:** https://elsayedelmandoh-gemini-3-web-search.hf.space
+
 ## Table of Contents
 - [Overview](#overview)
 - [Project Structure](#project-structure)
